@@ -5,7 +5,7 @@ A responsive, image-free portfolio for GitHub Pages.
 ## Structure
 
 - `index.html` — portfolio landing page
-- `styles.css` — design tokens, responsive layout, light/dark themes, and case-study styles
+- `Style.css` — design tokens, responsive layout, light/dark themes, and case-study styles
 - `app.js` — mobile navigation, theme toggle, scroll-spy, and contact-form mailto handling
 - `work/` — individual project case studies, including the QBDVision internship workflow
 

@@ -3,12 +3,92 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0;url=./index.html">
-  <link rel="canonical" href="https://au199.github.io/PersonalPage/">
-  <title>Akul Gumudavalli — Portfolio</title>
-  <script>window.location.replace("./index.html");</script>
+  <meta name="theme-color" content="#f4f3ef">
+  <meta name="description" content="Akul Gumudavalli — Computer Science student working across machine learning, software engineering, and robotics.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Akul Gumudavalli — Software & Machine Learning">
+  <meta property="og:description" content="Computer Science student building practical software, machine learning systems, and robotics tools.">
+  <meta property="og:url" content="https://au199.github.io/PersonalPage/">
+  <meta property="og:image" content="https://au199.github.io/PersonalPage/og-card.svg">
+  <title>Akul Gumudavalli — Software & Machine Learning</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="Style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <p>The portfolio has moved. <a href="./index.html">Open the new portfolio</a>.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Akul Gumudavalli home">AG<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme"><span aria-hidden="true">◐</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+<section class="hero section-wrap" id="top" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE · CINCINNATI, OH</p>
+      <h1 id="hero-title">Akul<br><em> Gumudavalli</em></h1>
+      <div class="hero-bottom">
+        <p class="hero-intro">I'm Akul, a Computer Science student focused on machine learning, software engineering, and tools that solve practical problems.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#projects">Explore projects <span>↓</span></a><a class="text-link" href="https://github.com/AU199" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div>
+      </div>
+      <div class="hero-rule"><span>01 / 05</span><span>BUILD · TEST · IMPROVE</span></div>
+    </section>
+<section class="section-wrap about-section" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><div><p class="eyebrow">A LITTLE CONTEXT</p><h2 id="about-title">About me.</h2></div><p class="section-note">I like understanding how systems work, then building something useful with that understanding.</p></div>
+      <div class="about-grid"><p class="about-lead">I'm a Computer Science student at the University of Cincinnati. My work so far has moved between model training, computer vision, data tools, and robotics.</p><div class="about-copy"><p>During my software engineering internship at QBDVision, I worked on pipeline components for training small language models on pharmaceutical and company-specific data. That gave me practical experience preparing datasets, fine-tuning models, and evaluating training workflows.</p><p>Outside of coursework and internships, I build projects to learn unfamiliar tools. I also spend time with FIRST Robotics, where I have worked in scouting, strategy, and programming, and have helped younger students get started with STEM.</p><p>I'm interested in software engineering opportunities where I can contribute, learn from experienced engineers, and work on technically challenging problems.</p></div></div>
+    </section>
+<section class="section-wrap toolkit-section" id="skills" aria-labelledby="toolkit-title">
+      <div class="section-heading"><div><p class="eyebrow">TOOLS I USE</p><h2 id="skills-title">Skills.</h2></div><p class="section-note">Grouped by how I use them, not by proficiency scores.</p></div>
+      <div class="toolkit-grid">
+        <div class="toolkit-group"><h3>Languages</h3><p>Python · Java · JavaScript · HTML/CSS · C++ (basic) · VBA</p></div>
+        <div class="toolkit-group"><h3>ML & data</h3><p>PyTorch · NumPy · Pandas · OpenCV · Matplotlib · Hugging Face · LangChain</p></div>
+        <div class="toolkit-group"><h3>Engineering</h3><p>Git · GitHub · REST APIs · Requests · WPILib · Onshape · KiCad</p></div>
+        <div class="toolkit-group"><h3>Methods</h3><p>Deep learning · NLP · Computer vision · QLoRA / PEFT · OOP · Data cleaning · Alpha-beta pruning</p></div>
+      </div>
+      <div class="education-strip"><div><p class="eyebrow">EDUCATION</p><h3>University of Cincinnati</h3><p>Computer Science · Class of 2031 · Undergraduate coursework</p></div><div class="education-detail"><strong>3.85 GPA</strong><span>College GPA</span></div>
+    </section>
+<section class="section-wrap experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><div><p class="eyebrow">WHERE I'VE CONTRIBUTED</p><h2 id="experience-title">Experience.</h2></div><p class="section-note">Engineering, mentoring, and teaching experience.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">JUN — AUG 2026</div><div class="timeline-content"><h3>Software Engineering Intern <span>· QBDVision</span></h3><p>Built pipeline components to train small language models on pharmaceutical and company-specific data. Prepared labeled datasets and used PyTorch, Hugging Face Datasets and Transformers, QLoRA, and PEFT for model training and evaluation.</p><div class="tag-line"><span>PyTorch</span><span>Hugging Face</span><span>QLoRA / PEFT</span><span>SLMs</span></div><a class="inline-link" href="work/qbdvision-slm-pipeline.html">Read the internship case study <span>↗</span></a></div></article>
+        <article class="timeline-item"><div class="timeline-date">FIRST ROBOTICS</div><div class="timeline-content"><h3>Scouting & Strategy Lead; Programming Lead</h3><p>Analyzed match statistics and evolving game strategies, coordinated with alliance teams, and led three students while teaching Java and WPILib.</p><div class="tag-line"><span>Java</span><span>WPILib</span><span>Strategy</span><span>Mentoring</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date">VOLUNTEER</div><div class="timeline-content"><h3>FIRST LEGO League Summer Camp Mentor</h3><p>Taught students in grades 3–8 STEM problem-solving and block-based programming, guiding small groups through challenges.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">VOLUNTEER</div><div class="timeline-content"><h3>SAT Math Tutor <span>· Schoolhouse</span></h3><p>Tutored six students across two weekly sessions over four weeks, with an emphasis on independent problem-solving.</p></div></article>
+      </div>
+    </section>
+<section class="section-wrap work-section" id="projects" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">PROJECTS</p><h2 id="projects-title">Selected projects.</h2></div><p class="section-note">Software, machine learning, and hardware projects with implementation notes and technical context.</p></div>
+      <div class="project-list">
+        <article class="project-row"><div class="project-index">01</div><div class="project-main"><p class="project-type">MACHINE LEARNING · PYTHON</p><h3>Neural Network Chess Engine</h3><p>A chess engine combining a convolutional neural network with alpha-beta pruning to select moves.</p><a class="inline-link" href="work/chess-engine.html">Read the case study <span>↗</span></a></div><div class="project-aside"><span>PyTorch</span><span>NumPy</span><span>python-chess</span></div></article>
+        <article class="project-row"><div class="project-index">02</div><div class="project-main"><p class="project-type">COMPUTER VISION · PYTHON</p><h3>Emotion Recognizer</h3><p>A real-time CNN application that classifies facial features from a camera feed and displays results in a Pygame window.</p><a class="inline-link" href="work/emotion-recognizer.html">Read the case study <span>↗</span></a></div><div class="project-aside"><span>PyTorch</span><span>OpenCV</span><span>Pygame</span></div></article>
+        <article class="project-row"><div class="project-index">03</div><div class="project-main"><p class="project-type">DATA ENGINEERING · PYTHON</p><h3>Competition Picker</h3><p>A scouting utility that combines FIRST and Statbotics data into competition-level CSV reports for a selected time window.</p><a class="inline-link" href="work/competition-picker.html">Read the case study <span>↗</span></a></div><div class="project-aside"><span>Python</span><span>REST APIs</span><span>CSV</span></div></article>
+        <article class="project-row"><div class="project-index">04</div><div class="project-main"><p class="project-type">HARDWARE · PCB DESIGN</p><h3>Mechanical Keyboard PCB</h3><p>A hands-on PCB project covering schematic capture, routing, component selection, and bill-of-materials cost trade-offs.</p><a class="inline-link" href="work/keyboard-pcb.html">Read the case study <span>↗</span></a></div><div class="project-aside"><span>KiCad</span><span>PCB layout</span><span>BOM</span></div></article>
+      </div>
+      <p class="section-footnote">More experiments and source code are available on <a href="https://github.com/AU199" target="_blank" rel="noopener noreferrer">GitHub ↗</a>.</p>
+    </section>
+<section class="metrics-band" aria-label="Selected outcomes">
+      <div class="metrics-inner">
+        <div class="metric"><strong>98<span>%</span></strong><p>Reported accuracy in direct-lighting tests for the emotion recognizer.</p></div>
+        <div class="metric"><strong>3</strong><p>Team members taught Java programming and WPILib through FIRST Robotics.</p></div>
+        <div class="metric"><strong>6</strong><p>Students tutored in SAT Math through Schoolhouse.</p></div>
+        <div class="metric"><strong>3<span> mo.</span></strong><p>Software engineering internship at QBDVision, summer 2026.</p></div>
+      </div>
+    </section>
+<section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-wrap contact-inner"><div><p class="eyebrow">GET IN TOUCH</p><h2 id="contact-title">Have a problem<br><em>worth solving?</em></h2><p class="contact-copy">For software engineering opportunities, project discussions, or collaboration, send me a message.</p><a class="button button-light" href="mailto:akulgmvl@gmail.com">Email Akul <span>↗</span></a></div>
+        <form class="contact-form" id="contact-form">
+          <label for="sender-name">Your name</label><input id="sender-name" name="name" autocomplete="name" required maxlength="100" placeholder="Name">
+          <label for="sender-email">Your email</label><input id="sender-email" name="email" type="email" autocomplete="email" required maxlength="160" placeholder="you@example.com">
+          <label for="sender-message">Message</label><textarea id="sender-message" name="message" rows="4" required maxlength="3000" placeholder="What would you like to discuss?"></textarea>
+          <button class="button button-light form-submit" type="submit"><span class="submit-label">Prepare email</span><span>↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite">This form opens your email app; it does not send data to a server.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="wordmark" href="#top">AG<span>.</span></a><p>© <span id="year">2026</span> Akul Gumudavalli</p><div><a href="https://github.com/AU199" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/akul-gumudavalli-513505315" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:akulgmvl@gmail.com">Email ↗</a></div></footer>
 </body>
 </html>
