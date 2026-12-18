@@ -58,7 +58,7 @@
           <li><strong>Legal filtering:</strong> ranked predictions are intersected with the legal moves generated for the current board. This prevents an invalid model prediction from being expanded by the search.</li>
           <li><strong>Position evaluation:</strong> the evaluation path combines a neural-network estimate with a material-and-castling heuristic. The heuristic assigns piece values and adds a small castling-rights term.</li>
         </ul>
-        <p>The checked-in model script defines a convolutional evaluation network: a board tensor is passed through convolutional layers, global average pooling, and dense layers to produce a scalar evaluation. The search script also loads a separate move-ranking model.</p>
+        <p>The checked-in evaluation-model script defines a convolutional network with a 14 × 8 × 8 input tensor. It permutes the board dimensions into channel-last form, applies two 64-filter 3 × 3 convolutions followed by a 128-filter 3 × 3 convolution, then uses global average pooling and dense layers of 256 and 64 units. A dropout layer precedes the final single-value evaluation output. This script is written with Keras and TensorFlow.</p><p>The search script also loads a separate move-ranking model. That model is referenced by the integration code, but its training script and saved weights are not included in the public repository snapshot.</p>
       </section>
       <section id="search">
         <h2>Alpha-beta search</h2>
