@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Technical case study: small language model training pipeline work at QBDVision.">
+  <title>Small Language Model Training Pipeline — Akul Gumudavalli</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../styles.css"><script src="../app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="wordmark" href="../index.html">AG<span>.</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+    <a href="../index.html#about">About</a><a href="../index.html#skills">Skills</a><a href="../index.html#experience">Experience</a><a href="../index.html#projects">Projects</a><a class="nav-contact" href="../index.html#contact">Contact ↗</a><button class="theme-toggle" type="button" aria-label="Switch color theme">◐</button>
+  </nav>
+</header>
+<main id="main" class="section-wrap">
+  <section class="case-hero">
+    <a class="back-link" href="../index.html#experience">← BACK TO EXPERIENCE</a>
+    <p class="eyebrow">EXPERIENCE / QBDVISION</p>
+    <h1>Small Language Model<br><em>Training Pipeline</em></h1>
+    <p class="case-deck">Pipeline components for preparing company-specific pharmaceutical data and training small language models.</p>
+    <dl class="case-meta">
+      <div><dt>Role</dt><dd>Software Engineering Intern</dd></div><div><dt>Timeline</dt><dd>June – August 2026</dd></div><div><dt>Focus</dt><dd>Data + model training</dd></div><div><dt>Stack</dt><dd>PyTorch, Hugging Face</dd></div>
+    </dl>
+  </section>
+  <div class="case-body">
+    <aside class="case-sidebar"><a href="#context">01 — Context</a><a href="#workflow">02 — Workflow</a><a href="#training">03 — Training methods</a><a href="#engineering">04 — Engineering focus</a><a href="#reflection">05 — Takeaways</a></aside>
+    <div class="case-content">
+      <section id="context">
+        <h2>Context</h2>
+        <p>At QBDVision, I worked on software engineering tasks supporting the training of small language models (SLMs) on pharmaceutical and company-specific data. The work sat at the intersection of data preparation and model fine-tuning: training quality depended on both the input examples and the way the model was adapted.</p>
+        <p>My contribution was to build pipeline components, prepare labeled datasets, and work with the model-training stack. This case study describes the workflow and techniques I worked with; it does not claim a quantified accuracy gain or a production deployment result.</p>
+      </section>
+      <section id="workflow">
+        <h2>Training workflow</h2>
+        <p>The work can be understood as a sequence of connected stages. Dataset preparation came before model training, and the training configuration determined how the model learned from the prepared examples.</p>
+        <div class="pipeline-flow" role="img" aria-label="Workflow: pharmaceutical and company data, labeled dataset preparation, Hugging Face data and model tooling, parameter-efficient fine-tuning, trained small language model">
+          <div class="pipeline-node"><span>01 / INPUT</span><strong>Domain data</strong><small>Pharmaceutical + company-specific information</small></div>
+          <div class="pipeline-arrow" aria-hidden="true">↓</div>
+          <div class="pipeline-node"><span>02 / PREPARE</span><strong>Labeled datasets</strong><small>Prepare examples for model training</small></div>
+          <div class="pipeline-arrow" aria-hidden="true">↓</div>
+          <div class="pipeline-node"><span>03 / PIPELINE</span><strong>Hugging Face tooling</strong><small>Datasets + Transformers</small></div>
+          <div class="pipeline-arrow" aria-hidden="true">↓</div>
+          <div class="pipeline-node"><span>04 / ADAPT</span><strong>QLoRA + PEFT</strong><small>Parameter-efficient fine-tuning</small></div>
+          <div class="pipeline-arrow" aria-hidden="true">↓</div>
+          <div class="pipeline-node pipeline-output"><span>05 / RESULT</span><strong>Trained SLM</strong><small>Model adapted to the provided domain examples</small></div>
+        </div>
+      </section>
+      <section id="training">
+        <h2>Training methods</h2>
+        <ul>
+          <li><strong>PyTorch:</strong> used as the deep-learning framework for model training.</li>
+          <li><strong>Hugging Face Datasets:</strong> used in the dataset workflow for preparing and handling training examples.</li>
+          <li><strong>Hugging Face Transformers:</strong> used for working with pretrained transformer models and training workflows.</li>
+          <li><strong>QLoRA and PEFT:</strong> applied parameter-efficient fine-tuning methods rather than treating every model parameter as a trainable parameter.</li>
+          <li><strong>Next-token prediction:</strong> the language-model training objective used to teach the model to predict subsequent tokens from context.</li>
+          <li><strong>Prompt engineering:</strong> used to shape the instructions and context presented to the model.</li>
+        </ul>
+      </section>
+      <section id="engineering">
+        <h2>Engineering focus</h2>
+        <p>The most important part of this work was treating the training pipeline as a system rather than a single model call. Dataset construction, labeling, model configuration, and prompting all affect what a fine-tuned model can learn from the available domain data.</p>
+        <div class="case-callout"><strong>Data quality is part of model quality.</strong><p>Preparing labeled examples was not a separate administrative step; it was part of the technical workflow that made domain-specific training possible.</p></div>
+        <p>The technologies I worked with included Python, PyTorch, Hugging Face Datasets and Transformers, QLoRA, PEFT, next-token prediction, and prompt engineering.</p>
+      </section>
+      <section id="reflection">
+        <h2>What I took away</h2>
+        <p>This internship gave me practical experience with the steps between a pretrained language model and a domain-adapted training workflow. I gained exposure to dataset preparation, parameter-efficient fine-tuning, and the engineering decisions involved in connecting data processing with model training.</p>
+        <div class="case-cta"><a class="button button-dark" href="../index.html#experience">Back to experience <span>↗</span></a><a class="text-link" href="chess-engine.html">Next case study →</a></div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="site-footer"><a class="wordmark" href="../index.html">AG<span>.</span></a><p>© <span id="year">2026</span> Akul Gumudavalli</p><div><a href="https://github.com/AU199">GitHub ↗</a><a href="mailto:akulgmvl@gmail.com">Email ↗</a></div></footer>
+</body></html>
