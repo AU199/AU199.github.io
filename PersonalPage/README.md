@@ -7,7 +7,11 @@ A responsive, image-free portfolio for GitHub Pages.
 - `index.html` — portfolio landing page
 - `styles.css` — design tokens, responsive layout, light/dark themes, and case-study styles
 - `app.js` — mobile navigation, theme toggle, scroll-spy, and contact-form mailto handling
-- `work/` — individual project case studies
+- `work/` — individual project case studies, including the QBDVision internship workflow
+
+## Homepage order
+
+The landing page follows this sequence after the hero: About, Skills, Experience, Projects, then Contact.
 - `favicon.svg` — typographic monogram
 - `og-card.svg` — typographic Open Graph preview
 
