@@ -541,9 +541,7 @@ textarea {
 }
 
 .contact-inner {
-    display: grid;
-    grid-template-columns: 1fr 390px;
-    gap: 100px
+    display: block;
 }
 
 .contact-inner .eyebrow {
@@ -576,59 +574,21 @@ textarea {
     background: #dfe7d9
 }
 
-.contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding-top: 5px
-}
 
-.contact-form label {
-    font: 10px var(--mono);
-    color: #a7ada3;
-    margin-top: 8px
-}
 
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    background: transparent;
-    border: 1px solid #555b52;
-    color: #fff;
-    padding: 12px 13px;
-    border-radius: 0;
-    outline: none;
-    font: 13px var(--sans);
-    resize: vertical
-}
 
-.contact-form input:focus,
-.contact-form textarea:focus {
-    border-color: #a9bd9f;
-    box-shadow: 0 0 0 2px rgba(169, 189, 159, .15)
-}
 
-.contact-form input::placeholder,
-.contact-form textarea::placeholder {
-    color: #858a81
-}
 
-.form-submit {
-    margin-top: 12px;
-    align-self: flex-start;
-    border: 0
-}
 
-.form-submit:disabled {
-    opacity: .65;
-    cursor: wait
-}
 
-.form-status {
-    font: 10px var(--mono);
-    color: #a7ada3;
-    line-height: 1.5
-}
+
+
+
+
+
+
+
+
 
 .site-footer {
     width: min(var(--max), calc(100% - 56px));
@@ -926,52 +886,14 @@ textarea {
     }
 
     .contact-inner {
-        grid-template-columns: 1fr;
-        gap: 45px
+        display: block;
     }
 
     .contact-section {
         padding: 70px 0
     }
 
-    .contact-form {
-        max-width: 500px
-    }
-
-    .site-footer {
-        padding: 22px 0;
-        flex-wrap: wrap
-    }
-
-    .site-footer>div {
-        width: 100%;
-        order: 3
-    }
-
-    .case-hero {
-        padding: 65px 0 40px
-    }
-
-    .case-meta {
-        grid-template-columns: repeat(2, 1fr)
-    }
-
-    .case-body {
-        grid-template-columns: 1fr;
-        gap: 25px;
-        padding-top: 35px
-    }
-
-    .case-sidebar {
-        display: flex;
-        gap: 18px;
-        flex-wrap: wrap
-    }
-
-    .case-sidebar a {
-        margin: 0
-    }
-}
+    
 
 @media(max-width:420px) {
     .hero-actions {
