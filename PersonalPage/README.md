@@ -6,7 +6,7 @@ A responsive, image-free portfolio for GitHub Pages.
 
 - `personalPage.html` — portfolio landing page
 - `Style.css` — design tokens, responsive layout, light/dark themes, and case-study styles
-- `app.js` — mobile navigation, theme toggle, scroll-spy, and contact-form mailto handling
+- `app.js` — mobile navigation, theme toggle, and scroll-spy
 - `work/` — individual project case studies, including the QBDVision internship workflow
 
 ## Homepage order
@@ -22,10 +22,6 @@ Open `personalPage.html` in a browser, or serve this directory with any static H
 ## GitHub Pages
 
 The site is static and uses relative paths, so it can be published from the repository under `/PersonalPage/`.
-
-## Contact form
-
-The form validates fields in the browser and prepares an email addressed to the portfolio owner using the visitor's default email application. It does not submit data to a server or store visitor messages.
 
 ## Content notes
 
