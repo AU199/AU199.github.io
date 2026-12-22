@@ -43,20 +43,5 @@
     sections.forEach(section => observer.observe(section));
   }
 
-  const form = document.querySelector('#contact-form');
-  const status = document.querySelector('#form-status');
-  form?.addEventListener('submit', event => {
-    event.preventDefault();
-    if (!form.reportValidity()) return;
-    const button = form.querySelector('button[type="submit"]');
-    const label = button.querySelector('.submit-label');
-    const data = new FormData(form);
-    const subject = encodeURIComponent('Portfolio enquiry from ' + data.get('name'));
-    const body = encodeURIComponent('Name: ' + data.get('name') + '\nEmail: ' + data.get('email') + '\n\n' + data.get('message'));
-    button.disabled = true;
-    label.textContent = 'Opening email…';
-    status.textContent = 'Your email app should open with the message prepared. No form data is stored on this site.';
-    window.location.href = 'mailto:akulgmvl@gmail.com?subject=' + subject + '&body=' + body;
-    window.setTimeout(() => { button.disabled = false; label.textContent = 'Prepare email'; }, 1200);
-  });
+
 })();
