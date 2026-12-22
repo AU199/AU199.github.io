@@ -4,7 +4,7 @@ A responsive, image-free portfolio for GitHub Pages.
 
 ## Structure
 
-- `index.html` — portfolio landing page
+- `personalPage.html` — portfolio landing page
 - `Style.css` — design tokens, responsive layout, light/dark themes, and case-study styles
 - `app.js` — mobile navigation, theme toggle, scroll-spy, and contact-form mailto handling
 - `work/` — individual project case studies, including the QBDVision internship workflow
@@ -17,7 +17,7 @@ The landing page follows this sequence after the hero: About, Skills, Experience
 
 ## Local preview
 
-Open `index.html` in a browser, or serve this directory with any static HTTP server.
+Open `personalPage.html` in a browser, or serve this directory with any static HTTP server.
 
 ## GitHub Pages
 
